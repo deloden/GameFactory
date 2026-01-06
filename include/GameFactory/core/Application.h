@@ -14,8 +14,8 @@ namespace GameFactory
         void fixedUpdate();
         void shutdown();
 
-        bool m_isRunning;
-        double m_timeAccumulator;
+        bool m_isRunning{};
+        double m_timeAccumulator{};
         Simulation m_simulation;
     };
 }

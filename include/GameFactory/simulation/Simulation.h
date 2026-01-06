@@ -29,7 +29,7 @@ namespace GameFactory {
 
     private:
         World m_world;
-        uint64_t m_tick = 0;
+        uint64_t m_tick{};
         std::vector<std::unique_ptr<ISystem>> m_systems;
         std::unique_ptr<EntityFactory> m_entityFactory;
     };

@@ -11,7 +11,7 @@ namespace GameFactory {
         int getHeight() const;
 
     private:
-        int m_width;
-        int m_height;
+        int m_width{};
+        int m_height{};
     };
 }

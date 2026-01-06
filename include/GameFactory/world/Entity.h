@@ -8,14 +8,14 @@ namespace GameFactory {
 
     struct Entity
     {
-        int id = 0;
+        int id{};
 
-        int x = 0;
-        int y = 0;
+        int x{};
+        int y{};
 
         const EntityPrototype* prototype = nullptr;
 
-        float progress = 0.0f;
+        float progress{};
     };
 
 }

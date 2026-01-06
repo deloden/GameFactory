@@ -16,7 +16,7 @@ namespace GameFactory {
 
     private:
         World& m_world;
-        uint64_t m_tickCounter = 0;
+        uint64_t m_tickCounter{};
     };
 
 }

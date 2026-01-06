@@ -41,7 +41,7 @@ namespace GameFactory {
         std::vector<Entity> m_entities;
         TileGrid m_grid;
 
-        int m_nextEntityId = 1;
+        int m_nextEntityId{};
     };
 
 }

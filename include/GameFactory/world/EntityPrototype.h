@@ -17,13 +17,13 @@ namespace GameFactory {
         std::string name;    
         EntityType type;      
 
-        bool isStatic;        
-        bool canMove;         
+        bool isStatic{};
+        bool canMove{};
 
-        int width;            
-        int height;
+        int width{};
+        int height{};
 
-        char renderChar;     
+        char renderChar{ '?' };
     };
 
 }

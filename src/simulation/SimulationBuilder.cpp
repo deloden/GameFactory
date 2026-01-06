@@ -23,10 +23,11 @@ namespace GameFactory {
         simulation.addSystem(
             std::make_unique<EntityMoveSystem>(world)
         );
-
+        
         simulation.addSystem(
             std::make_unique<ConsoleRenderSystem>(world)
         );
+
         simulation.setEntityFactory(std::move(entityFactory));
     }
 
